@@ -18,7 +18,7 @@ public class JpaUtil {
     }
 
     public static EntityManager getEntityManager() {
-        return emf.createEntityManager(); // EntityManager es ligero, se crea por cada operación/sesión
+        return emf.createEntityManager(); // EntityManager es ligero, se crea por cada operación/sesión.
     }
 
     public static void close() {
